@@ -1,0 +1,19 @@
+pnpm-lock.yaml
+  s_cd96d564a4a1ae::t_879534c18c4fd2 94-95,286,380,423,444,579,618,701,734,805,900,946,1052,1070,1104,1129,1162,1196,1233,1299,1330,1358,1386,1414,1451,1507,1532,1557,1650,1683,1730,1751,5071-5072,5814-5816,10762,10765,11280-11281,11432,12409,12420,12437,12473,12537,13203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "f91363f3b3aed8a150a79f41a7d95b36cb87bfb3",
+  "prompts": {},
+  "sessions": {
+    "s_cd96d564a4a1ae": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_073ae024cffe7sRhMMB6Yle8vs",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Hiroshi Ogawa <4232207+hi-ogawa@users.noreply.github.com>"
+    }
+  }
+}
